@@ -1,17 +1,17 @@
-# 🛡️ Aegis · Guardián de Pendientes (Descarga Oficial)
+# 🛡️ Aegis · Guardián de Pendientes (Portable Native Edition)
 
-Aplicación portable moderna con ventana translúcida difuminada, calendario mensual, alertas interactivas suaves y actualizaciones automáticas con **cero pérdida de datos**.
+Aplicación nativa ultrarrápida y **100% portable** con estética **Crystal UI**, calendario mensual interactivo, esfera horaria radial de 24h, alertas del Guardián y **auto-actualizaciones seguras con cero pérdida de datos**.
 
 ---
 
-## ⬇️ Descarga en 1 Clic (Windows 10/11 & Linux)
+## ⬇️ Descarga Directa en 1 Clic (Windows 10 / 11 — Cero Instalación)
 
-👉 **[Descargar Aegis Portable — Archivo Único sin Terminal (.pyzw)](https://github.com/blasmg/task-guardian-releases/releases/latest/download/Aegis-TaskGuardian.pyzw)**
+👉 **[Descargar Aegis-TaskGuardian.exe (Ejecutable Portable Único)](https://github.com/blasmg/task-guardian-releases/releases/latest/download/Aegis-TaskGuardian.exe)**
 
-*(O descarga el paquete `.zip` con guía incluida: **[Aegis-TaskGuardian-Portable-MultiPC.zip](https://github.com/blasmg/task-guardian-releases/releases/latest/download/Aegis-TaskGuardian-Portable-MultiPC.zip)**)*
+### Cómo usarlo en Windows 10 / 11:
+1. Descarga **`Aegis-TaskGuardian.exe`** en cualquier carpeta o memoria USB (**no requiere instalar Python ni nada adicional**).
+2. Haz **doble clic** directo en `Aegis-TaskGuardian.exe`.
+3. Tus pendientes y temas quedan guardados en la carpeta `./data/` junto al ejecutable y se preservan intactos en cada actualización automática.
 
-### Cómo abrirlo (para cualquier usuario):
-1. **En Windows 10 / 11**: instala una sola vez *Python 3.12* gratis desde la **Microsoft Store** (si aún no lo tienes) y haz doble clic directo en **`Aegis-TaskGuardian.pyzw`** (abre sin consola negra).
-2. **En Linux**: ejecuta **`Iniciar-Linux.sh`** (o `./Aegis-TaskGuardian.pyzw`).
-
-> La aplicación se actualiza sola automáticamente cuando hay mejoras nuevas, sin pedir cuentas ni configuraciones técnicas, y conservando siempre el 100% de tus pendientes y colores preferidos.
+### En Linux (x86_64):
+👉 **[Descargar aegis-task-guardian-linux-amd64](https://github.com/blasmg/task-guardian-releases/releases/latest/download/aegis-task-guardian-linux-amd64)**
